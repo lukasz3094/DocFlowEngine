@@ -51,7 +51,7 @@ namespace DocFlow.Infrastructure.Migrations
 
                     b.HasIndex("DocumentId");
 
-                    b.ToTable("DocumentLogs");
+                    b.ToTable("AuditLogs");
                 });
 
             modelBuilder.Entity("DocFlow.Domain.Entites.Document", b =>

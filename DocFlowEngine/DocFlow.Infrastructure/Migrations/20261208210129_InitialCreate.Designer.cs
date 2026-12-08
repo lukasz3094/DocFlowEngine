@@ -13,7 +13,7 @@ using NpgsqlTypes;
 namespace DocFlow.Infrastructure.Migrations
 {
     [DbContext(typeof(AppDbContext))]
-    [Migration("20261208195458_InitialCreate")]
+    [Migration("20261208210129_InitialCreate")]
     partial class InitialCreate
     {
         /// <inheritdoc />
@@ -54,7 +54,7 @@ namespace DocFlow.Infrastructure.Migrations
 
                     b.HasIndex("DocumentId");
 
-                    b.ToTable("DocumentLogs");
+                    b.ToTable("AuditLogs");
                 });
 
             modelBuilder.Entity("DocFlow.Domain.Entites.Document", b =>

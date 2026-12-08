@@ -32,7 +32,7 @@ namespace DocFlow.Infrastructure.Migrations
                 });
 
             migrationBuilder.CreateTable(
-                name: "DocumentLogs",
+                name: "AuditLogs",
                 columns: table => new
                 {
                     Id = table.Column<Guid>(type: "uuid", nullable: false),
@@ -43,9 +43,9 @@ namespace DocFlow.Infrastructure.Migrations
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_DocumentLogs", x => x.Id);
+                    table.PrimaryKey("PK_AuditLogs", x => x.Id);
                     table.ForeignKey(
-                        name: "FK_DocumentLogs_Documents_DocumentId",
+                        name: "FK_AuditLogs_Documents_DocumentId",
                         column: x => x.DocumentId,
                         principalTable: "Documents",
                         principalColumn: "Id",
@@ -53,13 +53,13 @@ namespace DocFlow.Infrastructure.Migrations
                 });
 
             migrationBuilder.CreateIndex(
-                name: "IX_DocumentLogs_CorrelationId",
-                table: "DocumentLogs",
+                name: "IX_AuditLogs_CorrelationId",
+                table: "AuditLogs",
                 column: "CorrelationId");
 
             migrationBuilder.CreateIndex(
-                name: "IX_DocumentLogs_DocumentId",
-                table: "DocumentLogs",
+                name: "IX_AuditLogs_DocumentId",
+                table: "AuditLogs",
                 column: "DocumentId");
 
             migrationBuilder.CreateIndex(
@@ -79,7 +79,7 @@ namespace DocFlow.Infrastructure.Migrations
         protected override void Down(MigrationBuilder migrationBuilder)
         {
             migrationBuilder.DropTable(
-                name: "DocumentLogs");
+                name: "AuditLogs");
 
             migrationBuilder.DropTable(
                 name: "Documents");
