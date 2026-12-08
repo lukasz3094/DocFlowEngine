@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="DocFlow.Domain/DocFlow.Domain.csproj"/>
+  <Project Path="DocFlow.Application/DocFlow.Application.csproj"/>
+  <Project Path="DocFlow.Infrastructure/DocFlow.Infrastructure.csproj"/>
+  <Project Path="DocFlow.Api/DocFlow.Api.csproj"/>
+  <Project Path="DocFlow.Worker/DocFlow.Worker.csproj"/>
+</Solution>

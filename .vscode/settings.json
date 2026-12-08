@@ -1,0 +1,11 @@
+{
+  "csharp-dev-tools.entityFramework.migrationPreferences": {
+    "DocFlowEngine.slnx": {
+      "startupProject": "DocFlow.Api/DocFlow.Api.csproj",
+      "migrationsProject": "DocFlow.Infrastructure/DocFlow.Infrastructure.csproj",
+      "dbContextClass": "",
+      "migrationsFolder": "Migrations",
+      "targetMigration": ""
+    }
+  }
+}
