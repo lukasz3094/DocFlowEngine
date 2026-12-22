@@ -3,6 +3,7 @@
   <ItemGroup>
     <ProjectReference Include="..\DocFlow.Infrastructure\DocFlow.Infrastructure.csproj" />
     <ProjectReference Include="..\DocFlow.Application\DocFlow.Application.csproj" />
+    <ProjectReference Include="..\DocFlow.Contracts\DocFlow.Contracts.csproj" />
   </ItemGroup>
 
   <ItemGroup>
@@ -11,6 +12,10 @@
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
       <PrivateAssets>all</PrivateAssets>
     </PackageReference>
+    <PackageReference Include="WolverineFx.EntityFrameworkCore" />
+    <PackageReference Include="WolverineFx.Postgresql" />
+    <PackageReference Include="WolverineFx.RabbitMQ" />
+    <PackageReference Include="WolverineFx.RuntimeCompilation" />
   </ItemGroup>
 
   <PropertyGroup>

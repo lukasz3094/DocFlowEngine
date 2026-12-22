@@ -2,6 +2,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\DocFlow.Domain\DocFlow.Domain.csproj" />
+    <ProjectReference Include="..\DocFlow.Contracts\DocFlow.Contracts.csproj" />
   </ItemGroup>
 
   <PropertyGroup>

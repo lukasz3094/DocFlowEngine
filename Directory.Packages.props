@@ -8,5 +8,9 @@
     <PackageVersion Include="DotNetEnv" Version="3.2.0" />
     <PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.15" />
     <PackageVersion Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.4" />
+    <PackageVersion Include="WolverineFx.EntityFrameworkCore" Version="7.4.0" />
+    <PackageVersion Include="WolverineFx.Postgresql" Version="7.4.0" />
+    <PackageVersion Include="WolverineFx.RabbitMQ" Version="7.4.0" />
+    <PackageVersion Include="WolverineFx.RuntimeCompilation" Version="7.4.0" />
   </ItemGroup>
 </Project>

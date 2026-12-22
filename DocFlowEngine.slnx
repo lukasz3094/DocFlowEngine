@@ -1,9 +1,10 @@
 <Solution>
   <Folder Name="/src/">
-    <Project Path="src/DocFlow.Api/DocFlow.Api.csproj" />
-    <Project Path="src/DocFlow.Application/DocFlow.Application.csproj" />
-    <Project Path="src/DocFlow.Domain/DocFlow.Domain.csproj" />
-    <Project Path="src/DocFlow.Infrastructure/DocFlow.Infrastructure.csproj" />
-    <Project Path="src/DocFlow.Worker/DocFlow.Worker.csproj" />
+    <Project Path="src/DocFlow.Api/DocFlow.Api.csproj"/>
+    <Project Path="src/DocFlow.Application/DocFlow.Application.csproj"/>
+    <Project Path="src/DocFlow.Domain/DocFlow.Domain.csproj"/>
+    <Project Path="src/DocFlow.Infrastructure/DocFlow.Infrastructure.csproj"/>
+    <Project Path="src/DocFlow.Worker/DocFlow.Worker.csproj"/>
+    <Project Path="src/DocFlow.Contracts/DocFlow.Contracts.csproj"/>
   </Folder>
 </Solution>

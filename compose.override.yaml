@@ -12,3 +12,15 @@ services:
       ConnectionStrings__DefaultConnection: "Host=postgres;Port=5432;Database=DocFlow;Username=devuser;Password=devpassword"
       ConnectionStrings__RabbitMq: "amqp://guest:guest@rabbitmq:5672"
       ConnectionStrings__Redis: "redis:6379"
+
+  worker:
+    build:
+      target: dev
+    volumes:
+      - .:/src
+      - /src/src/DocFlow.Worker/bin
+      - /src/src/DocFlow.Worker/obj
+    environment:
+      DOTNET_ENVIRONMENT: Development
+      ConnectionStrings__DefaultConnection: "Host=postgres;Port=5432;Database=DocFlow;Username=devuser;Password=devpassword"
+      ConnectionStrings__RabbitMq: "amqp://guest:guest@rabbitmq:5672"

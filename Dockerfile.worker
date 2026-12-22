@@ -1,0 +1,15 @@
+FROM mcr.microsoft.com/dotnet/sdk:10.0 AS dev
+WORKDIR /src
+ENV DOTNET_USE_POLLING_FILE_WATCHER=true
+CMD ["dotnet", "watch", "run", "--project", "src/DocFlow.Worker/DocFlow.Worker.csproj", "--no-launch-profile"]
+
+FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+WORKDIR /src
+COPY . .
+RUN dotnet publish "src/DocFlow.Worker/DocFlow.Worker.csproj" -c Release -o /app/publish
+
+FROM mcr.microsoft.com/dotnet/runtime:10.0-alpine AS final
+WORKDIR /app
+COPY --from=build /app/publish .
+USER app
+ENTRYPOINT ["dotnet", "DocFlow.Worker.dll"]

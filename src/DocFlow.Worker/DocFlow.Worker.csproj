@@ -1,17 +1,27 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+﻿<Project Sdk="Microsoft.NET.Sdk.Worker">
 
   <ItemGroup>
     <ProjectReference Include="..\DocFlow.Infrastructure\DocFlow.Infrastructure.csproj" />
+    <ProjectReference Include="..\DocFlow.Contracts\DocFlow.Contracts.csproj" />
   </ItemGroup>
 
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    <UserSecretsId>dotnet-DocFlow.Worker-local</UserSecretsId>
   </PropertyGroup>
 
 
   <ItemGroup>
     <PackageReference Remove="DotNetEnv" />
+  </ItemGroup>
+
+
+  <ItemGroup>
+    <PackageReference Include="DotNetEnv" />
+    <PackageReference Include="WolverineFx.Postgresql" />
+    <PackageReference Include="WolverineFx.RabbitMQ" />
+    <PackageReference Include="WolverineFx.RuntimeCompilation" />
   </ItemGroup>
 </Project>
