@@ -4,7 +4,7 @@ using DocFlow.Application.Common.Interfaces;
 using DocFlow.Application.Documents;
 using DocFlow.Api.Endpoints;
 
-DotNetEnv.Env.TraversePath().Load();
+DotNetEnv.Env.NoClobber().Load();
 
 var builder = WebApplication.CreateBuilder(args);
 
