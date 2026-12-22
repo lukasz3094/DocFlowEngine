@@ -2,6 +2,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\DocFlow.Infrastructure\DocFlow.Infrastructure.csproj" />
+    <ProjectReference Include="..\DocFlow.Application\DocFlow.Application.csproj" />
   </ItemGroup>
 
   <ItemGroup>

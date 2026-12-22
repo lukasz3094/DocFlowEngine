@@ -1,0 +1,14 @@
+services:
+  api:
+    build:
+      target: dev
+    volumes:
+      - .:/src
+      - /src/src/DocFlow.Api/bin
+      - /src/src/DocFlow.Api/obj
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_URLS: http://+:8080
+      ConnectionStrings__DefaultConnection: "Host=postgres;Port=5432;Database=DocFlow;Username=devuser;Password=devpassword"
+      ConnectionStrings__RabbitMq: "amqp://guest:guest@rabbitmq:5672"
+      ConnectionStrings__Redis: "redis:6379"
