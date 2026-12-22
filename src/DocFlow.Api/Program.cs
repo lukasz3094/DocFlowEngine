@@ -42,9 +42,6 @@ builder.Host.UseWolverine(opts =>
 	opts.UseRabbitMq(new Uri(rabbitMqUri))
 		.AutoProvision();
 
-	opts.ListenToRabbitQueue("document-uploaded")
-		.UseDurableInbox();
-
 	opts.PublishMessage<DocumentUploadedEvent>()
 		.ToRabbitQueue("document-uploaded")
 		.UseDurableOutbox();
